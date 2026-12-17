@@ -8,7 +8,7 @@
     {
       "name": "ai-starter-kit",
       "source": "./",
-      "description": "Starterpaket: Grilling, Playwright-Browsersteuerung, Dokumente zu Markdown."
+      "description": "Starterpaket: Grilling, Browser, Dokumente, Animation, Sicherheit, CI/CD, Prompts schärfen, Ordnerstruktur."
     },
     {
       "name": "superpowers",
@@ -56,6 +56,34 @@
         "sha": "8db36338810d0942567b97ce439affd1619fcf31"
       },
       "description": "Original-Plugin (v2.15.0): Design-Werte und HTML-Präsentationen (slides)."
+    },
+    {
+      "name": "unslop",
+      "source": {
+        "source": "github",
+        "repo": "heydamir/unslop",
+        "sha": "620163eedb3529d9cd23a3994ed8d287d06f760d"
+      },
+      "description": "Original-Plugin: fertige Oberflächen prüfen, damit sie nicht nach KI aussehen."
+    },
+    {
+      "name": "egm",
+      "source": {
+        "source": "github",
+        "repo": "google/elephant-goldfish-model",
+        "sha": "9e9b7175c6f0ec0eaa4650d87530375bd3d6aba8"
+      },
+      "description": "Original-Plugin (v0.2.0) von Google: Pläne und Dokumente mit frischem Blick prüfen."
+    },
+    {
+      "name": "setup-recommender",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/claude-plugins-official.git",
+        "path": "plugins/claude-code-setup",
+        "sha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
+      },
+      "description": "Plugin von Anthropic (Original: claude-code-setup, v1.0.1), hier als setup-recommender gelistet: Vorschläge für Hooks, Skills und MCP-Server eines Projekts."
     }
   ]
 }

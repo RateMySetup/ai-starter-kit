@@ -1,7 +1,7 @@
 {
   "name": "ai-starter-kit",
-  "version": "1.0.0",
-  "description": "Kuratiertes Starterpaket für Claude Code und Codex: Grilling, Playwright-Browsersteuerung und Dokumente zu Markdown.",
+  "version": "1.1.0",
+  "description": "Kuratiertes Starterpaket für Claude Code und Codex: Grilling, Playwright-Browsersteuerung, Dokumente zu Markdown, Animation, Sicherheit, CI/CD, Prompts schärfen und Ordnerstruktur.",
   "author": {
     "name": "RateMySetup"
   },
