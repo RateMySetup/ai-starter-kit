@@ -2,24 +2,21 @@
 
 All product, project and company names mentioned (for example Microsoft, Playwright, Firecrawl, Anthropic, Claude, OpenAI, Codex, Superpowers, Caveman, Impeccable, UI UX Pro Max, Unslop, EGM, Google, GitHub, Claude Code, Setup Recommender) are trademarks or names of their respective owners. They are used only to describe compatibility and content. No affiliation or endorsement is implied.
 
-## Grilling and Grill Me
+## Grilling
 
 Author: Matt Pocock. License: MIT.
 
 Upstream repository: https://github.com/mattpocock/skills
 
-Upstream paths:
+Upstream path:
 - skills/productivity/grilling/SKILL.md
-- skills/productivity/grill-me/SKILL.md
 
 License source: https://github.com/mattpocock/skills/blob/main/LICENSE
 
-Copied on 2026-11-25 from the existing local skill installation, including its UI metadata. All four supplied files are byte-identical to that local installation. Upstream SKILL.md content was inspected on the same date and matches, except that grilling differs from upstream in blank lines only (whitespace, no content change). The exact installed upstream revision is unknown; the hashes below identify the bundled files. No upstream version number is asserted.
+Copied on 2026-11-25 from the existing local skill installation, including its UI metadata. Both supplied files are byte-identical to that local installation. Upstream SKILL.md content was inspected on the same date and matches, except that grilling differs from upstream in blank lines only (whitespace, no content change). The exact installed upstream revision is unknown; the hashes below identify the bundled files. No upstream version number is asserted.
 
 SHA-256:
 
-- `caaf8b8de1684f96e26b28f3c29189db5c89cce4b73e1c93d86164f66ef88637` — `skills/grill-me/SKILL.md`
-- `c061e39c3e0f9d865fb1b97556d485704af2a8a58f4b8221a8917a5c2074a32b` — `skills/grill-me/agents/openai.yaml`
 - `a146842ed93ca43d833550fa9adf02e58cb63c83fea9d4b4522995b82242d4e2` — `skills/grilling/SKILL.md`
 - `1411d7df7d99b7e621a1ff8283c8133cc2464be63d064e52d8ce169c6800ee9b` — `skills/grilling/agents/openai.yaml`
 
